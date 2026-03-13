@@ -1,0 +1,18 @@
+<suite name="Gamil Test Suite">
+<test name="Send mail TestCase">
+<parameter name="emailid" value="dinesh2gamil.com"></parameter>
+<parameter name="sub" value="Test Mail"></parameter>
+<classes>
+<class name= "demos.SendMailTest"></class>
+</classes>
+</test>
+
+<test name="Receive Mail Test Case">
+<classes>
+<class name="demos.ReceiveMailTest"></class>
+</classes>
+</test>
+
+<!-- code 
+-->
+</suite>

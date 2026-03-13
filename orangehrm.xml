@@ -1,0 +1,23 @@
+<suite name= "OrangeHRM TestSuite">
+
+<test name="Admin Login TestCase with Valid Data">
+<parameter name="adminuid" value="Admin"></parameter>
+<parameter name="adminpwd" value="Qedge123!@#"></parameter>
+<classes>
+<class name ="orange_HRM_Testcases.AdminLoginTestwithValidData"></class>
+</classes>
+</test>
+
+
+
+<test name="Admin Login TestCase with Invalid Data">
+<parameter name="uid" value="abc"></parameter>
+<parameter name="pwd" value="xyz"></parameter>
+<classes>
+<class name="orange_HRM_Testcases.AdminLoginTestWithInvalidData"></class>
+</classes>
+
+</test>
+
+
+</suite>
